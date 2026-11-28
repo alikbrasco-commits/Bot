@@ -1,3 +1,5 @@
+pip>=24.0
+setuptools>=68.0
 aiogram==3.4.1
 aiohttp==3.9.5
 aiosqlite==0.20.0
